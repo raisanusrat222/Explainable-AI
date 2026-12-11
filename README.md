@@ -16,7 +16,8 @@ Code for the paper "Confidence Without Correction? Auditing Whether AI Explanati
 2. Put the Fitzpatrick17k image zip in your Google Drive (the notebook finds it automatically).
 3. Click Runtime → Run all. Results are saved to `MyDrive/derm_audit_full`.
 
-## Data (not included in this repository)
+## Data 
 - Fitzpatrick17k labels: https://github.com/mattgroh/fitzpatrick17k
 - Fitzpatrick17k images: available from the dataset authors through the request form linked on that page
 - SkinCon concept labels: https://skincon-dataset.github.io
+-`results/` and `figs/` contain the output tables and figures from the final run reported in the paper.
